@@ -1,12 +1,13 @@
 /* file name: ConsoleApplication13
 programmer: Esmatullah Bek
 Date: 02/ 2026
-Requirement: Write a program  that Display the following value in y on the screen.
-a) The variable x starts with the value 0.
-b) The variable y starts with the value  5
-c) Add 1 to x.
-d) Add 1 to y.
-e) Add x and y, and store the result in y.
+Requirement: Write a program  that Display the value in k on the screen.
+a)The variable j starts with the value 10.  
+b) The variable k starts with the value 2.  
+c) The variable L starts with the value 4
+d) Store the value of j times k in j.
+e) Store the value of k times L in L.  
+f) Add j and L, and store the result in k
 */
 
 #include <iostream>
@@ -14,15 +15,17 @@ e) Add x and y, and store the result in y.
 
 int main()
 {
-	int x = 0;
-	int y = 5;
+	int j = 10;
+	int k = 2;
+	int l = 4;
 
-	x = x + 1 ;
-	y = y + 1;
+	j = j * k;
+	l = k * l;
+	k = j + l;
 
 	
-	y = x + y; 
-	std:: cout << y; 
+	k = j + l; 
+	std:: cout << k; 
 
 
 	 
