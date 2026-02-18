@@ -1,11 +1,10 @@
 /* f+le name: ConsoleApplication13
 programmer: Esmatullah Bek
 Date: 02/ 2026
-Requirement: Write a program  thatDisplay the contents of the distance variable.
-a) Store 20 in the speed variable.  
-b) Store 10 in the time variable.  
-c) Multiply speed by time and store the result in the distance variable.  
-
+Requirement: Write a program  that Display the contents of the pressure variable. 
+a) Store 172.5 in the force variable.  
+b) re 27.5 in the area variable.  
+c) de area by force and store the result in the pressure variable.  
 */
 
 #include <iostream>
@@ -13,15 +12,15 @@ c) Multiply speed by time and store the result in the distance variable.
 
 int main()
 {
-	int S = 20;
-	int T = 10;
-	int D;
+	double force = 172.5;
+	double area = 27.5; 
+	double pressure; 
 
-	S = 20;
-	T = 10;
-	D = S * T; 
+	
+	pressure = area / force;
 
-	std::cout << D;
+
+	std::cout << pressure;
 
 	
 
